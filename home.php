@@ -47,7 +47,7 @@
     </section>
 
     <footer>
-        <p>Footer &copy; 2025</p>
+        <p>CITIES @ OTERO 2025</p>
     </footer>
 </body>
 </html>
